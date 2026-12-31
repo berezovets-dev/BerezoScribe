@@ -1,9 +1,10 @@
 {
-  "version": "1.0.2",
-  "url": "https://gofile.io/d/NTY2Ve19",
+  "version": "1.0.3",
+  "url": "https://gofile.io/d/BoAKAS2Z",
   "page": "https://f95zone.to/threads/berezoscribe-free-game-translator-for-windows-renpy-unity-rpg-maker-more-v1-0-2.330949/",
   "notes": {
-    "fr": "Version 1.0.2 : correction du bouton Jouer.",
-    "en": "Version 1.0.2: Play button fix."
+    "fr": "Version 1.0.3 : interface en 11 langues (dont le russe) et alerte de mise à jour.",
+    "en": "Version 1.0.3: interface in 11 languages (including Russian) and update notice.",
+    "ru": "Версия 1.0.3: интерфейс на 11 языках (включая русский) и уведомление об обновлениях."
   }
 }
